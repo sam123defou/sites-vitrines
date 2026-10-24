@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dar Nana — Salon de thé (démo)</title>
+<meta name="description" content="Site de démonstration d'un salon de thé et pâtisserie orientale fictif à Roubaix : carte, galerie, horaires, commande WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2f5d50">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@600;700&family=Tajawal:wght@400;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf4e8;--sand:#f3e4cc;--card:#fffaf2;--terra:#a94726;--mint:#2f5d50;--mint2:#e3efe9;--saff:#d9a441;--ink:#3a2a1f;--mut:#6e5a4b;--line:#e6d3b5;--wa:#1f9d55;
+--fh:"Playfair Display",Georgia,serif;--fb:"Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html[lang=ar]{--fh:Amiri,"Times New Roman",serif;--fb:Tajawal,Tahoma,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:16px/1.6 var(--fb);overflow-x:hidden;padding-bottom:84px}
+html[lang=ar] body{font-size:17px}
+a{color:inherit}
+svg{display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.demo{background:var(--ink);color:#fbe9c8;text-align:center;font-size:13px;font-weight:700;padding:6px 12px}
+.pat{background-color:var(--mint);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23d9a441' stroke-opacity='.28' stroke-width='1.2'%3E%3Crect x='16' y='16' width='24' height='24'/%3E%3Crect x='16' y='16' width='24' height='24' transform='rotate(45 28 28)'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 0l11 11M56 0L45 11M0 56l11-11M56 56L45 45'/%3E%3C/g%3E%3C/svg%3E")}
+header.top{position:sticky;top:0;z-index:20;background:rgba(251,244,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font:700 24px/1 var(--fh);color:var(--mint)}
+.logo svg{width:28px;height:28px;color:var(--terra)}
+nav.links{display:none;gap:22px}
+nav.links a{text-decoration:none;color:var(--mut);font-weight:700;font-size:15px}
+nav.links a:hover{color:var(--terra)}
+.lang{min-height:44px;min-width:44px;padding:0 14px;border:1.5px solid var(--mint);border-radius:999px;background:transparent;color:var(--mint);font:700 15px var(--fb);cursor:pointer}
+html[lang=fr] .lang{font-family:Tajawal,Tahoma,sans-serif}
+.hero{color:#fff8ec;padding:58px 0 0;position:relative}
+.hero .wrap{position:relative;z-index:1}
+.arch{background:rgba(29,60,51,.82);border:1.5px solid rgba(217,164,65,.6);border-radius:220px 220px 18px 18px;padding:64px 22px 30px;text-align:center;max-width:560px;margin:0 auto}
+.arch .star{width:46px;height:46px;margin:0 auto 10px;color:var(--saff)}
+.kicker{color:var(--saff);letter-spacing:2px;text-transform:uppercase;font-size:13px;font-weight:700}
+html[lang=ar] .kicker{letter-spacing:0;font-size:15px}
+h1{font:700 clamp(46px,13vw,78px)/1.05 var(--fh);margin:8px 0 12px}
+.lead{color:#f1e3c8;font-size:17px;max-width:440px;margin:0 auto}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-call{background:#fff8ec;color:var(--mint)}
+.btn:focus-visible,.lang:focus-visible,a:focus-visible{outline:3px solid var(--saff);outline-offset:3px}
+.scallop{height:28px;margin-top:46px;background:radial-gradient(circle at 14px 0,transparent 14px,var(--cream) 14.5px) 0 0/28px 28px repeat-x}
+section{padding:52px 0}
+h2{font:700 clamp(32px,8vw,44px)/1.15 var(--fh);color:var(--mint);text-align:center}
+.orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px 0 8px;color:var(--saff)}
+.orn::before,.orn::after{content:"";width:46px;height:1.5px;background:currentColor}
+.orn svg{width:18px;height:18px}
+.sub{color:var(--mut);text-align:center;margin-bottom:28px}
+.menu{display:grid;gap:18px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 18px}
+.cat h3{font:700 22px/1.2 var(--fh);color:var(--terra);margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.cat h3 svg{width:24px;height:24px;color:var(--saff)}
+.cat ul{list-style:none}
+.cat li{display:flex;align-items:baseline;gap:8px;padding:10px 0;border-bottom:1px dotted var(--line)}
+.cat li:last-child{border-bottom:0}
+.cat .n{font-weight:700}
+.cat .d{display:block;font-weight:400;font-size:13.5px;color:var(--mut)}
+.cat .dots{flex:1}
+.cat .p{font-weight:700;color:var(--mint);white-space:nowrap}
+.order{margin-top:22px;background:var(--mint2);border:1.5px dashed var(--mint);border-radius:18px;padding:18px;text-align:center}
+.order strong{display:block;color:var(--mint);font:700 20px/1.3 var(--fh);margin-bottom:4px}
+.order .btn{margin-top:12px}
+.alt{background:var(--sand)}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tile{position:relative;aspect-ratio:4/5;border-radius:120px 120px 16px 16px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.tile svg{width:48%;height:48%}
+.tile figcaption{position:absolute;inset:auto 0 0 0;padding:26px 10px 12px;text-align:center;font-weight:700;font-size:14px;color:#fff;background:linear-gradient(transparent,rgba(40,25,15,.78))}
+.t1{background:radial-gradient(circle at 50% 35%,#4f8a76,#2f5d50);color:#f6d68f}
+.t2{background:radial-gradient(circle at 50% 35%,#d0774f,#a94726);color:#fff1d6}
+.t3{background:radial-gradient(circle at 50% 35%,#f0c672,#c98d2e);color:#6a3b16}
+.t4{background:radial-gradient(circle at 50% 35%,#e7b98f,#b8794a);color:#fff7ea}
+.t5{color:#f6d68f}
+.t6{background:radial-gradient(circle at 50% 35%,#a8574a,#6e2f2a);color:#f6d68f}
+.hours{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.hours li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line)}
+.hours li:last-child{border-bottom:0}
+.hours .closed{color:var(--terra);font-weight:700}
+.hours li.today{background:var(--mint);color:#fff;font-weight:700}
+.hours li.today .closed{color:#ffd9c9}
+.hours li.today .day::after{content:attr(data-today);margin-inline-start:8px;font-size:11.5px;background:var(--saff);color:var(--ink);border-radius:999px;padding:2px 8px;vertical-align:middle}
+.status{margin-top:12px;text-align:center;color:var(--mut)}
+.status b{color:var(--mint)}
+.ram{margin-top:14px;font-size:14px;color:var(--mut);text-align:center}
+.grid2{display:grid;gap:34px}
+.addr{display:flex;gap:12px;align-items:flex-start;justify-content:center;margin-bottom:16px;text-align:start}
+.addr svg{width:24px;height:24px;color:var(--terra);flex:none;margin-top:3px}
+.map{width:100%;height:290px;border:0;border-radius:18px;border:3px solid var(--card);box-shadow:0 6px 24px rgba(58,42,31,.12)}
+footer{color:#f1e3c8;padding:30px 0;font-size:13.5px;text-align:center}
+footer p+p{margin-top:6px}
+.sticky{position:fixed;inset:auto 0 0 0;z-index:30;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,244,232,.97);border-top:1px solid var(--line)}
+.sticky .btn{flex:1;min-height:50px;padding:0 10px;font-size:15px}
+.sticky .btn-call{background:var(--mint);color:#fff}
+@media(min-width:760px){
+ body{padding-bottom:0}.sticky{display:none}nav.links{display:flex}
+ .menu{grid-template-columns:1fr 1fr}
+ .gal{grid-template-columns:repeat(3,1fr);gap:16px}
+ .grid2{grid-template-columns:1fr 1fr;align-items:start}
+ .map{height:340px}
+ .hero{padding-top:80px}
+}
+.p,.hours li>span:last-child{direction:ltr;unicode-bidi:isolate}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.8 4.92-1.29A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-2.92.77.78-2.85-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.85 2.04 4.76 4.76 0 0 0 1 2.53c.12.16 1.73 2.64 4.2 3.7 1.56.67 2.17.73 2.95.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+ <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3.5h3.5l2 5-2.5 1.6a11 11 0 0 0 5.9 5.9l1.6-2.5 5 2V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2Z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12Z"/><circle cx="12" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12"/><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)"/><circle cx="12" cy="12" r="2.4"/></g></symbol>
+ <symbol id="i-pot" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M24 6v4M20 10h8l2 6H18Z"/><path d="M14 18h20c2 4 2 14-2 18H16c-4-4-4-14-2-18Z"/><path d="M34 22c4-2 8-4 10-8M14 22c-3 0-5 3-4 6s4 3 5 2"/><path d="M12 40h24"/><path d="M18 26h12M19 31h10"/></g></symbol>
+ <symbol id="i-glass" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M14 10h20l-3 30H17Z"/><path d="M15.5 20h17M16.5 30h15"/><path d="M22 6c0-2 2-2 2-4M27 6c0-2 2-2 2-4"/><path d="M30 14c3-3 7-2 8 1-3 2-6 1-8-1Z"/></g></symbol>
+ <symbol id="i-cake" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 36h36M8 36c2-10 30-10 32 0"/><path d="M12 30c3-5 5-7 8-7M28 23c3 0 5 2 8 7"/><path d="M16 18c2-6 14-6 16 0-2 2-14 2-16 0Z"/><path d="M24 11v-3"/></g></symbol>
+ <symbol id="i-msemen" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="9" y="9" width="30" height="30" rx="3" transform="rotate(8 24 24)"/><rect x="15" y="15" width="18" height="18" rx="2" transform="rotate(8 24 24)"/><path d="M30 6c4 0 6 3 6 6" stroke-linecap="round"/><circle cx="37" cy="14" r="2.5" fill="currentColor"/></g></symbol>
+ <symbol id="i-lantern" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M24 3v5M18 8h12l4 8H14Z"/><path d="M14 16h20l-2 18H16Z"/><path d="M24 16v18M19 16l1 18M29 16l-1 18"/><path d="M16 34h16l-3 6H19Z M24 40v4"/></g></symbol>
+ <symbol id="i-tray" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><ellipse cx="24" cy="30" rx="20" ry="8"/><ellipse cx="24" cy="28" rx="15" ry="5"/><circle cx="17" cy="23" r="3"/><circle cx="24" cy="21" r="3"/><circle cx="31" cy="23" r="3"/><path d="M20 17l2-3 2 3M27 16l2-3 2 3" stroke-linecap="round"/></g></symbol>
+</svg>
+
+<div class="demo" role="note" data-i18n="demo">Site de démonstration — commerce fictif</div>
+
+<header class="top">
+ <div class="wrap bar">
+  <a class="logo" href="#accueil" aria-label="Dar Nana"><svg aria-hidden="true"><use href="#i-star"/></svg><span data-i18n="brand">Dar Nana</span></a>
+  <nav class="links" aria-label="Navigation">
+   <a href="#carte" data-i18n="nav1">La carte</a><a href="#galerie" data-i18n="nav2">Galerie</a><a href="#horaires" data-i18n="nav3">Horaires</a><a href="#acces" data-i18n="nav4">Accès</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Lire le site en arabe">العربية</button>
+ </div>
+</header>
+
+<main id="accueil">
+ <div class="hero pat">
+  <div class="wrap">
+   <div class="arch">
+    <svg class="star" aria-hidden="true"><use href="#i-star"/></svg>
+    <p class="kicker" data-i18n="kicker">Salon de thé · Pâtisserie orientale</p>
+    <h1 data-i18n="brand">Dar Nana</h1>
+    <p class="lead" data-i18n="lead">Thé à la menthe servi à l'ancienne, pâtisseries maison et msemen tout chauds, comme chez grand-mère.</p>
+    <div class="cta">
+     <a class="btn btn-wa js-wa" href="https://wa.me/213558709317" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="wa">Commander sur WhatsApp</span></a>
+     <a class="btn btn-call" href="tel:+213558709317"><svg aria-hidden="true"><use href="#i-tel"/></svg><span data-i18n="call">Appeler</span></a>
+    </div>
+   </div>
+  </div>
+  <div class="scallop" aria-hidden="true"></div>
+ </div>
+
+ <section id="carte">
+  <div class="wrap">
+   <h2 data-i18n="c_title">La carte</h2>
+   <div class="orn" aria-hidden="true"><svg><use href="#i-star"/></svg></div>
+   <p class="sub" data-i18n="c_sub">Tout est préparé sur place, chaque jour.</p>
+   <div class="menu">
+    <div class="cat">
+     <h3><svg aria-hidden="true"><use href="#i-glass"/></svg><span data-i18n="cat1">Thés &amp; boissons</span></h3>
+     <ul>
+      <li><span class="n"><span data-i18n="m1">Thé à la menthe</span><span class="d" data-i18n="m1d">Le verre</span></span><span class="dots"></span><span class="p">2,00 €</span></li>
+      <li><span class="n"><span data-i18n="m2">Théière à partager</span><span class="d" data-i18n="m2d">2 à 3 personnes</span></span><span class="dots"></span><span class="p">5,50 €</span></li>
+      <li><span class="n"><span data-i18n="m3">Café noir ou café au lait</span></span><span class="dots"></span><span class="p">2,00 €</span></li>
+      <li><span class="n"><span data-i18n="m4">Jus d'orange pressé</span></span><span class="dots"></span><span class="p">4,00 €</span></li>
+      <li><span class="n"><span data-i18n="m5">Lait à l'amande et fleur d'oranger</span></span><span class="dots"></span><span class="p">4,50 €</span></li>
+     </ul>
+    </div>
+    <div class="cat">
+     <h3><svg aria-hidden="true"><use href="#i-cake"/></svg><span data-i18n="cat2">Pâtisseries maison</span></h3>
+     <ul>
+      <li><span class="n"><span data-i18n="p1">Corne de gazelle</span><span class="d" data-i18n="pc">La pièce</span></span><span class="dots"></span><span class="p">1,50 €</span></li>
+      <li><span class="n"><span data-i18n="p2">Makrout au miel</span><span class="d" data-i18n="pc">La pièce</span></span><span class="dots"></span><span class="p">1,50 €</span></li>
+      <li><span class="n"><span data-i18n="p3">Baklava aux pistaches</span><span class="d" data-i18n="pc">La pièce</span></span><span class="dots"></span><span class="p">2,00 €</span></li>
+      <li><span class="n"><span data-i18n="p4">Chebakia</span><span class="d" data-i18n="pc">La pièce</span></span><span class="dots"></span><span class="p">1,20 €</span></li>
+      <li><span class="n"><span data-i18n="p5">Assortiment de 6 pièces</span></span><span class="dots"></span><span class="p">8,00 €</span></li>
+     </ul>
+    </div>
+    <div class="cat">
+     <h3><svg aria-hidden="true"><use href="#i-msemen"/></svg><span data-i18n="cat3">Crêpes &amp; salé</span></h3>
+     <ul>
+      <li><span class="n"><span data-i18n="r1">Msemen nature</span></span><span class="dots"></span><span class="p">2,00 €</span></li>
+      <li><span class="n"><span data-i18n="r2">Msemen miel et beurre</span></span><span class="dots"></span><span class="p">3,00 €</span></li>
+      <li><span class="n"><span data-i18n="r3">Msemen farci</span><span class="d" data-i18n="r3d">Oignons, viande hachée ou fromage</span></span><span class="dots"></span><span class="p">4,50 €</span></li>
+      <li><span class="n"><span data-i18n="r4">Harcha</span><span class="d" data-i18n="r4d">Galette de semoule, miel ou fromage</span></span><span class="dots"></span><span class="p">2,50 €</span></li>
+      <li><span class="n"><span data-i18n="r5">Baghrir (crêpe mille trous)</span></span><span class="dots"></span><span class="p">2,00 €</span></li>
+     </ul>
+    </div>
+    <div class="cat">
+     <h3><svg aria-hidden="true"><use href="#i-tray"/></svg><span data-i18n="cat4">Formules</span></h3>
+     <ul>
+      <li><span class="n"><span data-i18n="f_1">Pause Dar Nana</span><span class="d" data-i18n="f_1d">Thé à la menthe + 3 pâtisseries</span></span><span class="dots"></span><span class="p">7,00 €</span></li>
+      <li><span class="n"><span data-i18n="f_2">Petit-déjeuner marocain</span><span class="d" data-i18n="f_2d">Msemen, harcha, miel, beurre, olives, œuf, thé ou café, jus</span></span><span class="dots"></span><span class="p">9,50 €</span></li>
+      <li><span class="n"><span data-i18n="f_3">Plateau à partager</span><span class="d" data-i18n="f_3d">12 pâtisseries + théière</span></span><span class="dots"></span><span class="p">18,00 €</span></li>
+     </ul>
+    </div>
+   </div>
+   <div class="order">
+    <strong data-i18n="o_title">Plateaux pour vos fêtes</strong>
+    <span data-i18n="o_txt">Mariages, Aïd, fiançailles, naissances : commandez vos plateaux de pâtisseries 48 h à l'avance.</span><br>
+    <a class="btn btn-wa js-wa2" href="https://wa.me/213558709317" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="o_btn">Demander un devis</span></a>
+   </div>
+  </div>
+ </section>
+
+ <section id="galerie" class="alt">
+  <div class="wrap">
+   <h2 data-i18n="g_title">Galerie</h2>
+   <div class="orn" aria-hidden="true"><svg><use href="#i-star"/></svg></div>
+   <p class="sub" data-i18n="g_sub">Un aperçu de la maison.</p>
+   <div class="gal">
+    <figure class="tile t1" role="img" aria-label="Le thé à la menthe"><svg aria-hidden="true"><use href="#i-pot"/></svg><figcaption data-i18n="g1">Le thé à la menthe</figcaption></figure>
+    <figure class="tile t2" role="img" aria-label="Les verres ciselés"><svg aria-hidden="true"><use href="#i-glass"/></svg><figcaption data-i18n="g2">Les verres ciselés</figcaption></figure>
+    <figure class="tile t3" role="img" aria-label="Pâtisseries au miel"><svg aria-hidden="true"><use href="#i-cake"/></svg><figcaption data-i18n="g3">Pâtisseries au miel</figcaption></figure>
+    <figure class="tile t4" role="img" aria-label="Msemen du matin"><svg aria-hidden="true"><use href="#i-msemen"/></svg><figcaption data-i18n="g4">Msemen du matin</figcaption></figure>
+    <figure class="tile t5 pat" role="img" aria-label="La salle"><svg aria-hidden="true"><use href="#i-lantern"/></svg><figcaption data-i18n="g5">La salle</figcaption></figure>
+    <figure class="tile t6" role="img" aria-label="Plateaux de fête"><svg aria-hidden="true"><use href="#i-tray"/></svg><figcaption data-i18n="g6">Plateaux de fête</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <section id="horaires">
+  <div class="wrap grid2">
+   <div>
+    <h2 data-i18n="h_title">Horaires</h2>
+    <div class="orn" aria-hidden="true"><svg><use href="#i-star"/></svg></div>
+    <p class="sub" data-i18n="h_sub">Sur place ou à emporter.</p>
+    <ul class="hours" id="hours">
+     <li data-day="1"><span class="day" data-i18n="d1">Lundi</span><span class="closed" data-i18n="closed">Fermé</span></li>
+     <li data-day="2"><span class="day" data-i18n="d2">Mardi</span><span>10:00 – 20:00</span></li>
+     <li data-day="3"><span class="day" data-i18n="d3">Mercredi</span><span>10:00 – 20:00</span></li>
+     <li data-day="4"><span class="day" data-i18n="d4">Jeudi</span><span>10:00 – 20:00</span></li>
+     <li data-day="5"><span class="day" data-i18n="d5">Vendredi</span><span>14:00 – 22:00</span></li>
+     <li data-day="6"><span class="day" data-i18n="d6">Samedi</span><span>09:00 – 22:00</span></li>
+     <li data-day="0"><span class="day" data-i18n="d0">Dimanche</span><span>09:00 – 22:00</span></li>
+    </ul>
+    <p class="status" id="status" aria-live="polite"></p>
+    <p class="ram" data-i18n="ram">Horaires du Ramadan annoncés chaque année sur WhatsApp.</p>
+   </div>
+   <div id="acces">
+    <h2 data-i18n="a_title">Accès</h2>
+    <div class="orn" aria-hidden="true"><svg><use href="#i-star"/></svg></div>
+    <div class="addr"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong data-i18n="addr">00 place de l'Exemple, 59100 Roubaix</strong><br><span style="color:var(--mut);font-size:14px" data-i18n="addr2">Adresse fictive · à deux pas du centre-ville</span></div></div>
+    <iframe class="map" src="https://www.google.com/maps?q=Roubaix&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte de Roubaix" data-i18n-title="map"></iframe>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer class="pat">
+ <div class="wrap">
+  <p data-i18n="f1">© 2026 Dar Nana — commerce fictif, site réalisé à titre de démonstration.</p>
+  <p data-i18n="f2">Mentions légales : éditeur [nom du commerce, SIRET] · hébergement [hébergeur] · aucun cookie publicitaire.</p>
+  <p data-i18n="f3">Les boutons WhatsApp et « Appeler » contactent le créateur de ce site.</p>
+  <p><a href="../index.html" data-i18n="back">Retour à l'offre</a></p>
+ </div>
+</footer>
+
+<div class="sticky">
+ <a class="btn btn-wa js-wa" href="https://wa.me/213558709317" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="wa_s">WhatsApp</span></a>
+ <a class="btn btn-call" href="tel:+213558709317"><svg aria-hidden="true"><use href="#i-tel"/></svg><span data-i18n="call">Appeler</span></a>
+</div>
+
+<script>
+(function(){
+var T={
+fr:{demo:"Site de démonstration — commerce fictif",brand:"Dar Nana",nav1:"La carte",nav2:"Galerie",nav3:"Horaires",nav4:"Accès",kicker:"Salon de thé · Pâtisserie orientale",
+lead:"Thé à la menthe servi à l'ancienne, pâtisseries maison et msemen tout chauds, comme chez grand-mère.",wa:"Commander sur WhatsApp",wa_s:"WhatsApp",call:"Appeler",
+c_title:"La carte",c_sub:"Tout est préparé sur place, chaque jour.",cat1:"Thés & boissons",m1:"Thé à la menthe",m1d:"Le verre",m2:"Théière à partager",m2d:"2 à 3 personnes",
+m3:"Café noir ou café au lait",m4:"Jus d'orange pressé",m5:"Lait à l'amande et fleur d'oranger",cat2:"Pâtisseries maison",pc:"La pièce",p1:"Corne de gazelle",p2:"Makrout au miel",
+p3:"Baklava aux pistaches",p4:"Chebakia",p5:"Assortiment de 6 pièces",cat3:"Crêpes & salé",r1:"Msemen nature",r2:"Msemen miel et beurre",r3:"Msemen farci",r3d:"Oignons, viande hachée ou fromage",
+r4:"Harcha",r4d:"Galette de semoule, miel ou fromage",r5:"Baghrir (crêpe mille trous)",cat4:"Formules",f_1:"Pause Dar Nana",f_1d:"Thé à la menthe + 3 pâtisseries",
+f_2:"Petit-déjeuner marocain",f_2d:"Msemen, harcha, miel, beurre, olives, œuf, thé ou café, jus",f_3:"Plateau à partager",f_3d:"12 pâtisseries + théière",
+o_title:"Plateaux pour vos fêtes",o_txt:"Mariages, Aïd, fiançailles, naissances : commandez vos plateaux de pâtisseries 48 h à l'avance.",o_btn:"Demander un devis",
+g_title:"Galerie",g_sub:"Un aperçu de la maison.",g1:"Le thé à la menthe",g2:"Les verres ciselés",g3:"Pâtisseries au miel",g4:"Msemen du matin",g5:"La salle",g6:"Plateaux de fête",
+h_title:"Horaires",h_sub:"Sur place ou à emporter.",d0:"Dimanche",d1:"Lundi",d2:"Mardi",d3:"Mercredi",d4:"Jeudi",d5:"Vendredi",d6:"Samedi",closed:"Fermé",today:"Aujourd'hui",
+open:"Ouvert en ce moment",shut:"Fermé en ce moment",ram:"Horaires du Ramadan annoncés chaque année sur WhatsApp.",a_title:"Accès",
+addr:"00 place de l'Exemple, 59100 Roubaix",addr2:"Adresse fictive · à deux pas du centre-ville",map:"Carte de Roubaix",
+f1:"© 2026 Dar Nana — commerce fictif, site réalisé à titre de démonstration.",f3:"Les boutons WhatsApp et « Appeler » contactent le créateur de ce site.",back:"Retour à l'offre",f2:"Mentions légales : éditeur [nom du commerce, SIRET] · hébergement [hébergeur] · aucun cookie publicitaire.",
+msg:"Bonjour Dar Nana, je souhaite passer une commande. Pouvez-vous me renseigner ?",msg2:"Bonjour Dar Nana, je souhaite un devis pour un plateau de pâtisseries (date, nombre de personnes) :",
+langBtn:"العربية",langLbl:"Lire le site en arabe",title:"Dar Nana — Salon de thé (démo)"},
+ar:{demo:"موقع تجريبي — محلّ وهمي",brand:"دار نانا",nav1:"قائمة الطعام",nav2:"المعرض",nav3:"أوقات العمل",nav4:"العنوان",kicker:"صالون شاي · حلويات شرقية",
+lead:"شاي بالنعناع يُقدَّم على الطريقة التقليدية، وحلويات منزلية ومسمّن ساخن، كما في بيت الجدّة.",wa:"اطلب عبر واتساب",wa_s:"واتساب",call:"اتّصل بنا",
+c_title:"قائمة الطعام",c_sub:"كل شيء يُحضَّر في المحل يوميًا.",cat1:"الشاي والمشروبات",m1:"شاي بالنعناع",m1d:"الكأس",m2:"إبريق شاي للمشاركة",m2d:"لشخصين أو ثلاثة",
+m3:"قهوة سوداء أو قهوة بالحليب",m4:"عصير برتقال طازج",m5:"حليب باللوز وماء الزهر",cat2:"حلويات منزلية",pc:"القطعة",p1:"كعب الغزال",p2:"المقروط بالعسل",
+p3:"البقلاوة بالفستق",p4:"الشباكية",p5:"تشكيلة من 6 قطع",cat3:"الفطائر والمالحات",r1:"مسمّن عادي",r2:"مسمّن بالعسل والزبدة",r3:"مسمّن محشو",r3d:"بالبصل أو اللحم المفروم أو الجبن",
+r4:"الحرشة",r4d:"فطيرة السميد بالعسل أو الجبن",r5:"البغرير (فطيرة الألف ثقب)",cat4:"العروض",f_1:"استراحة دار نانا",f_1d:"شاي بالنعناع + 3 قطع حلوى",
+f_2:"فطور مغربي",f_2d:"مسمّن، حرشة، عسل، زبدة، زيتون، بيض، شاي أو قهوة، عصير",f_3:"صينية للمشاركة",f_3d:"12 قطعة حلوى + إبريق شاي",
+o_title:"صواني الحلويات لمناسباتكم",o_txt:"الأعراس، العيد، الخطوبة، العقيقة: اطلبوا صواني الحلويات قبل 48 ساعة.",o_btn:"اطلب عرض سعر",
+g_title:"المعرض",g_sub:"لمحة عن المحل.",g1:"الشاي بالنعناع",g2:"الكؤوس المنقوشة",g3:"حلويات بالعسل",g4:"مسمّن الصباح",g5:"قاعة الجلوس",g6:"صواني المناسبات",
+h_title:"أوقات العمل",h_sub:"في المحل أو للأخذ.",d0:"الأحد",d1:"الاثنين",d2:"الثلاثاء",d3:"الأربعاء",d4:"الخميس",d5:"الجمعة",d6:"السبت",closed:"مغلق",today:"اليوم",
+open:"مفتوح الآن",shut:"مغلق الآن",ram:"تُعلَن أوقات العمل في رمضان كل سنة عبر واتساب.",a_title:"العنوان",
+addr:"00 ساحة المثال، 59100 روبيه",addr2:"عنوان وهمي · على بعد خطوات من وسط المدينة",map:"خريطة روبيه",
+f1:"© 2026 دار نانا — محلّ وهمي، موقع أُنجز لغرض العرض فقط.",f3:"أزرار واتساب والاتصال توصلك بمصمّم هذا الموقع.",back:"العودة إلى العرض",f2:"البيانات القانونية: الناشر [اسم المحل ورقم SIRET] · الاستضافة [اسم المستضيف] · بدون ملفات تعريف إعلانية.",
+msg:"السلام عليكم دار نانا، أودّ تقديم طلب. هل يمكنكم إفادتي؟",msg2:"السلام عليكم دار نانا، أودّ الحصول على عرض سعر لصينية حلويات (التاريخ وعدد الأشخاص):",
+langBtn:"Français",langLbl:"Lire le site en français",title:"دار نانا — صالون شاي (موقع تجريبي)"}
+};
+/* Horaires en minutes depuis minuit : [ouverture, fermeture] par jour (0 = dimanche) */
+var H={0:[[540,1320]],1:[],2:[[600,1200]],3:[[600,1200]],4:[[600,1200]],5:[[840,1320]],6:[[540,1320]]};
+var cur="fr";
+function wa(t){return "https://wa.me/213558709317?text="+encodeURIComponent(t);}
+function apply(l){
+ cur=l;var t=T[l],d=document.documentElement;
+ d.lang=l;d.dir=l==="ar"?"rtl":"ltr";document.title=t.title;
+ document.querySelectorAll("[data-i18n]").forEach(function(e){var k=e.getAttribute("data-i18n");if(t[k]!=null)e.textContent=t[k];});
+ document.querySelectorAll("[data-i18n-title]").forEach(function(e){e.title=t[e.getAttribute("data-i18n-title")];});
+ document.querySelectorAll("figure.tile").forEach(function(f){f.setAttribute("aria-label",f.querySelector("figcaption").textContent);});
+ document.querySelector(".logo").setAttribute("aria-label",t.brand);
+ var b=document.getElementById("lang");b.textContent=t.langBtn;b.setAttribute("aria-label",t.langLbl);b.lang=l==="ar"?"fr":"ar";
+ document.querySelectorAll(".js-wa").forEach(function(a){a.href=wa(t.msg);});
+ document.querySelectorAll(".js-wa2").forEach(function(a){a.href=wa(t.msg2);});
+ today();
+ try{localStorage.setItem("demo-lang",l);}catch(e){}
+}
+/* Heure de Paris, quel que soit le fuseau du visiteur */
+function paris(){var p={};new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Paris",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value;});return{day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday),m:+p.hour*60+ +p.minute};}
+function today(){
+ var n=paris(),day=n.day,m=n.m,t=T[cur];
+ document.querySelectorAll("#hours li").forEach(function(li){
+  var on=+li.getAttribute("data-day")===day;li.classList.toggle("today",on);
+  li.querySelector(".day").setAttribute("data-today",t.today);
+  if(on)li.setAttribute("aria-current","date");else li.removeAttribute("aria-current");
+ });
+ var open=(H[day]||[]).some(function(r){return m>=r[0]&&m<r[1];});
+ document.getElementById("status").innerHTML="<b>"+(open?t.open:t.shut)+"</b>";
+}
+document.getElementById("lang").addEventListener("click",function(){apply(cur==="fr"?"ar":"fr");});
+var start="fr";
+try{var q=new URLSearchParams(location.search).get("lang");start=q||localStorage.getItem("demo-lang")||"fr";}catch(e){}
+apply(start==="ar"?"ar":"fr");
+setInterval(today,60000);
+})();
+</script>
+</body>
+</html>

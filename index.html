@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sites vitrines Roubaix</title>
+<meta name="description" content="Sites vitrines d'une page pour les commerces de Roubaix : barbiers, salons de thé, restaurants, boucheries. À partir de 150 €.">
+<meta name="theme-color" content="#14213d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--ink:#14213d;--mut:#4a5675;--card:#fff;--line:#dfe3ee;--acc:#e07a2f;--wa:#1f9d55}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+header{background:var(--ink);color:#fff;padding:48px 0 40px}
+.kicker{color:#ffb879;font-weight:600;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+h1{font-size:clamp(30px,8vw,46px);line-height:1.15;font-weight:800;margin:10px 0 12px}
+header p{color:#cfd6e8;max-width:560px}
+.price{display:inline-block;margin-top:18px;background:var(--acc);color:#1b0d00;font-weight:800;border-radius:999px;padding:6px 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none}
+.btn svg{width:22px;height:22px}
+.btn-wa{background:var(--wa);color:#fff;margin-top:22px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+section{padding:44px 0}
+h2{font-size:26px;font-weight:800;margin-bottom:16px}
+.demos{display:grid;gap:16px}
+.demo{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .15s}
+.demo:hover{transform:translateY(-3px)}
+.thumb{height:150px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;letter-spacing:1px}
+.thumb.b{background:repeating-linear-gradient(135deg,#111 0 14px,#181818 14px 28px);color:#d4af5a;font-family:Impact,"Arial Narrow",sans-serif}
+.thumb.s{background:#2f5d50;color:#f6d68f;font-family:Georgia,serif}
+.demo .txt{padding:16px 18px 18px}
+.demo h3{font-size:19px}
+.demo p{color:var(--mut);font-size:15px}
+.demo .go{display:inline-block;margin-top:8px;color:var(--acc);font-weight:600}
+.inc{list-style:none;display:grid;gap:10px}
+.inc li{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.inc li::before{content:"✓";color:var(--wa);font-weight:800}
+.tarifs{display:grid;gap:12px}
+.t{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.t b{display:block;font-size:22px}
+.t span{color:var(--mut);font-size:14.5px}
+.small{color:var(--mut);font-size:14px;margin-top:12px}
+footer{padding:28px 0 40px;text-align:center;color:var(--mut);font-size:13.5px}
+@media(min-width:720px){.demos{grid-template-columns:1fr 1fr}.inc{grid-template-columns:1fr 1fr}.tarifs{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <p class="kicker">Commerces de Roubaix et environs</p>
+  <h1>Un vrai site à vous, que vos clients trouvent et d'où ils vous écrivent en un clic.</h1>
+  <p>Un site vitrine d'une page, rapide et pensé pour le téléphone : vos clients voient vos prix, vos horaires et vous écrivent en un clic. En français, et en arabe si vous le souhaitez.</p>
+  <span class="price">À partir de 150 €</span><br>
+  <a class="btn btn-wa" href="https://wa.me/213558709317?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20site%20pour%20mon%20commerce." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.8 4.92-1.29A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-2.92.77.78-2.85-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>Me contacter sur WhatsApp</a>
+ </div>
+</header>
+<main>
+ <section>
+  <div class="wrap">
+   <h2>Exemples de sites</h2>
+   <div class="demos">
+    <a class="demo" href="barbier/index.html">
+     <div class="thumb b" aria-hidden="true">LE FADE ROUBAIX</div>
+     <div class="txt"><h3>Barbier</h3><p>Tarifs, galerie de coupes, horaires, réservation WhatsApp. Français / arabe.</p><span class="go">Voir la démo →</span></div>
+    </a>
+    <a class="demo" href="salon-de-the/index.html">
+     <div class="thumb s" aria-hidden="true">Dar Nana</div>
+     <div class="txt"><h3>Salon de thé &amp; pâtisserie</h3><p>Carte avec prix, plateaux de fête sur commande, horaires, plan d'accès. Français / arabe.</p><span class="go">Voir la démo →</span></div>
+    </a>
+   </div>
+   <p class="small">Les deux exemples présentent des commerces fictifs, créés pour la démonstration.</p>
+  </div>
+ </section>
+ <section style="padding-top:0">
+  <div class="wrap">
+   <h2>Ce qui est inclus</h2>
+   <ul class="inc">
+    <li>Une page claire, parfaite sur téléphone et ordinateur</li>
+    <li>Boutons WhatsApp et « Appeler » toujours visibles sur téléphone</li>
+    <li>Vos tarifs ou votre carte, faciles à lire</li>
+    <li>Une galerie avec vos photos (réalisations ou produits)</li>
+    <li>Vos horaires, avec le jour actuel mis en avant</li>
+    <li>Plan Google Maps pour vous trouver</li>
+    <li>Version en arabe si vous le souhaitez</li>
+    <li>Mise en ligne et hébergement gratuits + une modification offerte dans le mois</li>
+   </ul>
+   <p class="small">Nom de domaine personnalisé (ex. votre-commerce.fr) : environ 10 € par an, à votre charge.</p>
+   <p class="small">Devis et conditions envoyés avant de commencer : 50 % à la commande, 50 % à la livraison. Dans les exemples, les illustrations sont remplacées par vos photos.</p>
+  </div>
+ </section>
+ <section style="padding-top:0">
+  <div class="wrap">
+   <h2>Tarifs</h2>
+   <div class="tarifs">
+    <div class="t"><b>150 €</b><span>Site d'une page en français, avec vos textes et vos photos.</span></div>
+    <div class="t"><b>200 €</b><span>Site d'une page en français et en arabe.</span></div>
+    <div class="t"><b>5 à 10 € / mois</b><span>En option : mises à jour des prix, horaires et photos.</span></div>
+   </div>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="wrap"><p>© 2026 — Samai, création de sites vitrines pour les commerces de Roubaix · basé en Algérie</p></div>
+</footer>
+</body>
+</html>

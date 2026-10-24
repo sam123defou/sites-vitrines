@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Fade Roubaix — Barbier (démo)</title>
+<meta name="description" content="Site de démonstration d'un barbier fictif à Roubaix : tarifs, galerie, horaires, réservation WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cairo:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0d0d;--bg2:#161616;--card:#1c1c1c;--line:#2c2c2c;--gold:#d4af5a;--gold2:#f0d48a;--txt:#f3efe6;--mut:#b9b2a3;--wa:#25d366;
+--fh:"Bebas Neue",Impact,"Arial Narrow",sans-serif;--fb:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html[lang=ar]{--fh:Cairo,Tahoma,sans-serif;--fb:Cairo,Tahoma,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--txt);font:16px/1.6 var(--fb);overflow-x:hidden;padding-bottom:84px}
+a{color:inherit}
+img,svg{display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.demo{background:var(--gold);color:#111;text-align:center;font-size:13px;font-weight:600;padding:6px 12px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(13,13,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:58px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font:26px/1 var(--fh);letter-spacing:1px}
+.logo b{color:var(--gold)}
+html[lang=ar] .logo{font-size:20px;font-weight:700}
+nav.links{display:none;gap:22px}
+nav.links a{text-decoration:none;color:var(--mut);font-size:15px}
+nav.links a:hover{color:var(--gold)}
+.lang{min-height:44px;min-width:44px;padding:0 14px;border:1px solid var(--gold);border-radius:999px;background:transparent;color:var(--gold);font:600 15px var(--fb);cursor:pointer}
+html[lang=fr] .lang{font-family:Cairo,Tahoma,sans-serif}
+.hero{position:relative;padding:64px 0 56px;overflow:hidden;border-bottom:1px solid var(--line);
+background:radial-gradient(ellipse at 80% 0%,rgba(212,175,90,.18),transparent 60%),repeating-linear-gradient(135deg,#111 0 14px,#141414 14px 28px)}
+.hero .pole{position:absolute;inset-inline-end:-30px;top:30px;width:120px;height:120%;opacity:.12;transform:rotate(18deg);
+background:repeating-linear-gradient(45deg,var(--gold) 0 18px,transparent 18px 36px)}
+.kicker{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:13px;font-weight:600}
+html[lang=ar] .kicker{letter-spacing:0}
+h1{font:clamp(54px,15vw,104px)/.95 var(--fh);letter-spacing:1px;margin:10px 0 14px}
+html[lang=ar] h1{font-weight:700;font-size:clamp(42px,12vw,80px);line-height:1.2}
+h1 span{color:var(--gold)}
+.hero p.lead{color:var(--mut);max-width:520px;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#06260f}
+.btn-call{background:transparent;color:var(--txt);border:1.5px solid var(--gold)}
+.btn:focus-visible,.lang:focus-visible,a:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.badges span{font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:rgba(0,0,0,.35)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font:clamp(36px,9vw,52px)/1 var(--fh);letter-spacing:1px;margin-bottom:8px}
+html[lang=ar] h2{font-weight:700;font-size:clamp(28px,7vw,40px);line-height:1.3}
+h2::after{content:"";display:block;width:56px;height:3px;background:var(--gold);margin-top:10px}
+.sub{color:var(--mut);margin-bottom:26px}
+.prices{list-style:none;display:grid;gap:4px}
+.prices li{display:flex;align-items:baseline;gap:10px;padding:14px 4px;border-bottom:1px dashed var(--line)}
+.prices .n{font-weight:600}
+.prices .d{display:block;font-size:13.5px;color:var(--mut);font-weight:400}
+.prices .dots{flex:1}
+.prices .p{color:var(--gold);font:28px/1 var(--fh);white-space:nowrap}
+html[lang=ar] .prices .p{font:700 20px/1 Cairo,sans-serif}
+.note{margin-top:20px;font-size:14px;color:var(--mut);background:var(--card);border-inline-start:3px solid var(--gold);padding:12px 14px;border-radius:6px}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tile{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
+.tile svg{width:42%;height:42%;color:var(--gold)}
+.tile figcaption{position:absolute;inset:auto 0 0 0;padding:22px 10px 10px;font-size:13.5px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.t1{background:radial-gradient(circle at 30% 30%,#3a2f1a,#121212)}
+.t2{background:linear-gradient(160deg,#262626,#0b0b0b)}
+.t3{background:repeating-linear-gradient(45deg,#1a1a1a 0 10px,#202020 10px 20px)}
+.t4{background:radial-gradient(circle at 70% 20%,#2e2a22,#0e0e0e)}
+.t5{background:linear-gradient(200deg,#3b3220,#141414 70%)}
+.t6{background:conic-gradient(from 200deg at 50% 50%,#1b1b1b,#2b2416,#1b1b1b)}
+.hours{list-style:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.hours li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line)}
+.hours li:last-child{border-bottom:0}
+.hours .closed{color:#e08b7a}
+.hours li.today{background:linear-gradient(90deg,rgba(212,175,90,.22),rgba(212,175,90,.06));font-weight:600}
+.hours li.today .day::after{content:attr(data-today);margin-inline-start:8px;font-size:11.5px;background:var(--gold);color:#111;border-radius:999px;padding:2px 8px;vertical-align:middle}
+.status{margin-top:12px;font-size:14px;color:var(--mut)}
+.status b{color:var(--gold2)}
+.grid2{display:grid;gap:26px}
+.addr{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px}
+.addr svg{width:24px;height:24px;color:var(--gold);flex:none;margin-top:3px}
+.map{width:100%;height:280px;border:0;border-radius:14px;filter:grayscale(.6) contrast(1.05)}
+footer{padding:30px 0;color:var(--mut);font-size:13.5px;text-align:center}
+footer p+p{margin-top:6px}
+.sticky{position:fixed;inset:auto 0 0 0;z-index:30;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(13,13,13,.96);border-top:1px solid var(--line)}
+.sticky .btn{flex:1;min-height:50px;padding:0 10px;font-size:15px}
+@media(min-width:760px){
+ body{padding-bottom:0}.sticky{display:none}nav.links{display:flex}
+ .gal{grid-template-columns:repeat(3,1fr);gap:14px}
+ .grid2{grid-template-columns:1fr 1fr;align-items:start}
+ .prices{grid-template-columns:1fr 1fr;column-gap:40px}
+ .map{height:340px}
+ .hero{padding:96px 0 84px}
+}
+.p,.hours li>span:last-child{direction:ltr;unicode-bidi:isolate}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.8 4.92-1.29A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-2.92.77.78-2.85-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.85 2.04 4.76 4.76 0 0 0 1 2.53c.12.16 1.73 2.64 4.2 3.7 1.56.67 2.17.73 2.95.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+ <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3.5h3.5l2 5-2.5 1.6a11 11 0 0 0 5.9 5.9l1.6-2.5 5 2V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2Z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12Z"/><circle cx="12" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+ <symbol id="i-scissors" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.2 8.2 20 20M8.2 15.8 20 4"/></g></symbol>
+ <symbol id="i-razor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M3 15 13 5l5 1-1 5L7 21Z"/><path d="M13 5l2-2 6 6-2 2M9 13l2 2"/></g></symbol>
+ <symbol id="i-clipper" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><rect x="7" y="5" width="10" height="16" rx="3"/><path d="M7 9h10M9 5V2.5M11 5V2.5M13 5V2.5M15 5V2.5M12 14v3"/></g></symbol>
+ <symbol id="i-beard" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M5 8c0 7 3 13 7 13s7-6 7-13"/><path d="M8 13c2-1.2 6-1.2 8 0M5 8c0-3 3-5 7-5s7 2 7 5"/><path d="M10.5 16.5h3"/></g></symbol>
+ <symbol id="i-comb" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><rect x="2.5" y="6" width="19" height="4.5" rx="1.2"/><path d="M5 10.5V18M8 10.5V18M11 10.5V18M14 10.5V18M17 10.5V18M20 10.5V15"/></g></symbol>
+ <symbol id="i-chair" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M8 2.5h8v8H8zM5 10.5h14v3.5H5zM12 14v5M7.5 21h9M3 10.5v-2M21 10.5v-2"/></g></symbol>
+</svg>
+
+<div class="demo" role="note" data-i18n="demo">Site de démonstration — commerce fictif</div>
+
+<header class="top">
+ <div class="wrap bar">
+  <a class="logo" href="#accueil" aria-label="Le Fade Roubaix"><svg width="26" height="26" aria-hidden="true" style="color:var(--gold)"><use href="#i-scissors"/></svg><span>LE FADE <b>ROUBAIX</b></span></a>
+  <nav class="links" aria-label="Navigation">
+   <a href="#tarifs" data-i18n="nav1">Tarifs</a><a href="#galerie" data-i18n="nav2">Galerie</a><a href="#horaires" data-i18n="nav3">Horaires</a><a href="#acces" data-i18n="nav4">Accès</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Lire le site en arabe">العربية</button>
+ </div>
+</header>
+
+<main id="accueil">
+ <div class="hero">
+  <div class="pole" aria-hidden="true"></div>
+  <div class="wrap">
+   <p class="kicker" data-i18n="kicker">Barbier · Roubaix centre</p>
+   <h1 data-i18n-html="h1">Le Fade<br><span>Roubaix</span></h1>
+   <p class="lead" data-i18n="lead">Dégradés précis, barbe taillée au rasoir, contours nets. Avec ou sans rendez-vous, au cœur de Roubaix.</p>
+   <div class="cta">
+    <a class="btn btn-wa js-wa" href="https://wa.me/213558709317" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="wa">Réserver sur WhatsApp</span></a>
+    <a class="btn btn-call" href="tel:+213558709317"><svg aria-hidden="true"><use href="#i-tel"/></svg><span data-i18n="call">Appeler</span></a>
+   </div>
+   <div class="badges"><span data-i18n="b1">Sans rendez-vous</span><span data-i18n="b2">Carte bancaire acceptée</span><span data-i18n="b3">Coupe enfant</span></div>
+  </div>
+ </div>
+
+ <section id="tarifs">
+  <div class="wrap">
+   <h2 data-i18n="t_title">Prestations &amp; tarifs</h2>
+   <p class="sub" data-i18n="t_sub">Des prix clairs, affichés, sans surprise.</p>
+   <ul class="prices">
+    <li><span class="n"><span data-i18n="s1">Coupe homme</span><span class="d" data-i18n="s1d">Ciseaux ou tondeuse, shampoing inclus</span></span><span class="dots"></span><span class="p">15 €</span></li>
+    <li><span class="n"><span data-i18n="s2">Dégradé (fade)</span><span class="d" data-i18n="s2d">Américain, à blanc, mi-haut ou bas</span></span><span class="dots"></span><span class="p">18 €</span></li>
+    <li><span class="n"><span data-i18n="s3">Coupe + barbe</span><span class="d" data-i18n="s3d">La formule la plus demandée</span></span><span class="dots"></span><span class="p">25 €</span></li>
+    <li><span class="n"><span data-i18n="s4">Taille de barbe</span><span class="d" data-i18n="s4d">Traçage au rasoir</span></span><span class="dots"></span><span class="p">10 €</span></li>
+    <li><span class="n"><span data-i18n="s5">Rasage traditionnel</span><span class="d" data-i18n="s5d">Serviette chaude et rasoir</span></span><span class="dots"></span><span class="p">15 €</span></li>
+    <li><span class="n"><span data-i18n="s6">Contours</span><span class="d" data-i18n="s6d">Nuque et tempes</span></span><span class="dots"></span><span class="p">5 €</span></li>
+    <li><span class="n"><span data-i18n="s7">Coupe enfant</span><span class="d" data-i18n="s7d">Moins de 12 ans</span></span><span class="dots"></span><span class="p">12 €</span></li>
+    <li><span class="n"><span data-i18n="s8">Soin du visage</span><span class="d" data-i18n="s8d">Gommage, masque, serviette chaude</span></span><span class="dots"></span><span class="p">15 €</span></li>
+   </ul>
+   <p class="note" data-i18n="t_note">Réservez votre créneau sur WhatsApp pour ne pas attendre, surtout le vendredi et le samedi. Paiement en espèces ou par carte.</p>
+  </div>
+ </section>
+
+ <section id="galerie">
+  <div class="wrap">
+   <h2 data-i18n="g_title">Galerie</h2>
+   <p class="sub" data-i18n="g_sub">Quelques réalisations du salon.</p>
+   <div class="gal">
+    <figure class="tile t1" role="img" aria-label="Dégradé américain"><svg aria-hidden="true"><use href="#i-clipper"/></svg><figcaption data-i18n="g1">Dégradé américain</figcaption></figure>
+    <figure class="tile t2" role="img" aria-label="Barbe sculptée"><svg aria-hidden="true"><use href="#i-beard"/></svg><figcaption data-i18n="g2">Barbe sculptée</figcaption></figure>
+    <figure class="tile t3" role="img" aria-label="Rasage traditionnel"><svg aria-hidden="true"><use href="#i-razor"/></svg><figcaption data-i18n="g3">Rasage traditionnel</figcaption></figure>
+    <figure class="tile t4" role="img" aria-label="Coupe aux ciseaux"><svg aria-hidden="true"><use href="#i-scissors"/></svg><figcaption data-i18n="g4">Coupe aux ciseaux</figcaption></figure>
+    <figure class="tile t5" role="img" aria-label="Le salon"><svg aria-hidden="true"><use href="#i-chair"/></svg><figcaption data-i18n="g5">Le salon</figcaption></figure>
+    <figure class="tile t6" role="img" aria-label="Contours nets"><svg aria-hidden="true"><use href="#i-comb"/></svg><figcaption data-i18n="g6">Contours nets</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <section id="horaires">
+  <div class="wrap grid2">
+   <div>
+    <h2 data-i18n="h_title">Horaires</h2>
+    <p class="sub" data-i18n="h_sub">Ouvert six jours sur sept.</p>
+    <ul class="hours" id="hours">
+     <li data-day="1"><span class="day" data-i18n="d1">Lundi</span><span>13:00 – 20:00</span></li>
+     <li data-day="2"><span class="day" data-i18n="d2">Mardi</span><span>09:30 – 20:00</span></li>
+     <li data-day="3"><span class="day" data-i18n="d3">Mercredi</span><span>09:30 – 20:00</span></li>
+     <li data-day="4"><span class="day" data-i18n="d4">Jeudi</span><span>09:30 – 20:00</span></li>
+     <li data-day="5"><span class="day" data-i18n="d5">Vendredi</span><span>09:30 – 12:30 · 14:30 – 21:00</span></li>
+     <li data-day="6"><span class="day" data-i18n="d6">Samedi</span><span>09:00 – 21:00</span></li>
+     <li data-day="0"><span class="day" data-i18n="d0">Dimanche</span><span class="closed" data-i18n="closed">Fermé</span></li>
+    </ul>
+    <p class="status" id="status" aria-live="polite"></p>
+   </div>
+   <div id="acces">
+    <h2 data-i18n="a_title">Accès</h2>
+    <div class="addr"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong data-i18n="addr">00 rue de l'Exemple, 59100 Roubaix</strong><br><span class="d" style="color:var(--mut);font-size:14px" data-i18n="addr2">Adresse fictive · métro Roubaix Grand-Place à 5 min</span></div></div>
+    <iframe class="map" src="https://www.google.com/maps?q=Roubaix&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte de Roubaix" data-i18n-title="map"></iframe>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p data-i18n="f1">© 2026 Le Fade Roubaix — commerce fictif, site réalisé à titre de démonstration.</p>
+  <p data-i18n="f2">Mentions légales : éditeur [nom du commerce, SIRET] · hébergement [hébergeur] · aucun cookie publicitaire.</p>
+  <p data-i18n="f3">Les boutons WhatsApp et « Appeler » contactent le créateur de ce site.</p>
+  <p><a href="../index.html" data-i18n="back">Retour à l'offre</a></p>
+ </div>
+</footer>
+
+<div class="sticky">
+ <a class="btn btn-wa js-wa" href="https://wa.me/213558709317" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="wa_s">WhatsApp</span></a>
+ <a class="btn btn-call" href="tel:+213558709317"><svg aria-hidden="true"><use href="#i-tel"/></svg><span data-i18n="call">Appeler</span></a>
+</div>
+
+<script>
+(function(){
+var T={
+fr:{demo:"Site de démonstration — commerce fictif",nav1:"Tarifs",nav2:"Galerie",nav3:"Horaires",nav4:"Accès",kicker:"Barbier · Roubaix centre",h1:"Le Fade<br><span>Roubaix</span>",
+lead:"Dégradés précis, barbe taillée au rasoir, contours nets. Avec ou sans rendez-vous, au cœur de Roubaix.",wa:"Réserver sur WhatsApp",wa_s:"WhatsApp",call:"Appeler",
+b1:"Sans rendez-vous",b2:"Carte bancaire acceptée",b3:"Coupe enfant",t_title:"Prestations & tarifs",t_sub:"Des prix clairs, affichés, sans surprise.",
+s1:"Coupe homme",s1d:"Ciseaux ou tondeuse, shampoing inclus",s2:"Dégradé (fade)",s2d:"Américain, à blanc, mi-haut ou bas",s3:"Coupe + barbe",s3d:"La formule la plus demandée",
+s4:"Taille de barbe",s4d:"Traçage au rasoir",s5:"Rasage traditionnel",s5d:"Serviette chaude et rasoir",s6:"Contours",s6d:"Nuque et tempes",s7:"Coupe enfant",s7d:"Moins de 12 ans",
+s8:"Soin du visage",s8d:"Gommage, masque, serviette chaude",t_note:"Réservez votre créneau sur WhatsApp pour ne pas attendre, surtout le vendredi et le samedi. Paiement en espèces ou par carte.",
+g_title:"Galerie",g_sub:"Quelques réalisations du salon.",g1:"Dégradé américain",g2:"Barbe sculptée",g3:"Rasage traditionnel",g4:"Coupe aux ciseaux",g5:"Le salon",g6:"Contours nets",
+h_title:"Horaires",h_sub:"Ouvert six jours sur sept.",d0:"Dimanche",d1:"Lundi",d2:"Mardi",d3:"Mercredi",d4:"Jeudi",d5:"Vendredi",d6:"Samedi",closed:"Fermé",today:"Aujourd'hui",
+open:"Ouvert en ce moment",shut:"Fermé en ce moment",a_title:"Accès",addr:"00 rue de l'Exemple, 59100 Roubaix",addr2:"Adresse fictive · métro Roubaix Grand-Place à 5 min",map:"Carte de Roubaix",
+f1:"© 2026 Le Fade Roubaix — commerce fictif, site réalisé à titre de démonstration.",f3:"Les boutons WhatsApp et « Appeler » contactent le créateur de ce site.",back:"Retour à l'offre",f2:"Mentions légales : éditeur [nom du commerce, SIRET] · hébergement [hébergeur] · aucun cookie publicitaire.",
+msg:"Bonjour, je souhaite réserver une coupe chez Le Fade Roubaix. Quel créneau est disponible ?",langBtn:"العربية",langLbl:"Lire le site en arabe",title:"Le Fade Roubaix — Barbier (démo)"},
+ar:{demo:"موقع تجريبي — محلّ وهمي",nav1:"الأسعار",nav2:"المعرض",nav3:"أوقات العمل",nav4:"العنوان",kicker:"حلّاق · وسط مدينة روبيه",h1:"لو فيد<br><span>روبيه</span>",
+lead:"تدرّج دقيق، لحية مهذّبة بالموسى، وخطوط واضحة. بموعد أو بدون موعد، في قلب مدينة روبيه.",wa:"احجز عبر واتساب",wa_s:"واتساب",call:"اتّصل بنا",
+b1:"بدون موعد",b2:"نقبل الدفع بالبطاقة",b3:"قصّات للأطفال",t_title:"الخدمات والأسعار",t_sub:"أسعار واضحة ومعلنة، بلا مفاجآت.",
+s1:"قصّ شعر رجالي",s1d:"بالمقص أو بالماكينة، مع غسل الشعر",s2:"قصّة متدرّجة (فيد)",s2d:"أمريكية، على الصفر، متوسطة أو منخفضة",s3:"قصّ الشعر + اللحية",s3d:"الخدمة الأكثر طلبًا",
+s4:"تهذيب اللحية",s4d:"تحديد بالموسى",s5:"حلاقة تقليدية",s5d:"بالمنشفة الساخنة والموسى",s6:"تحديد الأطراف",s6d:"الرقبة والصدغان",s7:"قصّ شعر للأطفال",s7d:"أقل من 12 سنة",
+s8:"عناية بالوجه",s8d:"تقشير وقناع ومنشفة ساخنة",t_note:"احجز موعدك عبر واتساب لتتجنّب الانتظار، خاصة يومي الجمعة والسبت. الدفع نقدًا أو بالبطاقة.",
+g_title:"المعرض",g_sub:"بعض أعمال الصالون.",g1:"تدرّج أمريكي",g2:"لحية منحوتة",g3:"حلاقة تقليدية",g4:"قصّ بالمقص",g5:"الصالون",g6:"خطوط دقيقة",
+h_title:"أوقات العمل",h_sub:"مفتوح ستة أيام في الأسبوع.",d0:"الأحد",d1:"الاثنين",d2:"الثلاثاء",d3:"الأربعاء",d4:"الخميس",d5:"الجمعة",d6:"السبت",closed:"مغلق",today:"اليوم",
+open:"مفتوح الآن",shut:"مغلق الآن",a_title:"العنوان",addr:"00 شارع المثال، 59100 روبيه",addr2:"عنوان وهمي · على بعد 5 دقائق من محطة مترو روبيه غران بلاس",map:"خريطة روبيه",
+f1:"© 2026 لو فيد روبيه — محلّ وهمي، موقع أُنجز لغرض العرض فقط.",f3:"أزرار واتساب والاتصال توصلك بمصمّم هذا الموقع.",back:"العودة إلى العرض",f2:"البيانات القانونية: الناشر [اسم المحل ورقم SIRET] · الاستضافة [اسم المستضيف] · بدون ملفات تعريف إعلانية.",
+msg:"السلام عليكم، أودّ حجز موعد للحلاقة في لو فيد روبيه. ما هو الموعد المتاح؟",langBtn:"Français",langLbl:"Lire le site en français",title:"لو فيد روبيه — حلّاق (موقع تجريبي)"}
+};
+/* Horaires en minutes depuis minuit : [ouverture, fermeture] par jour (0 = dimanche) */
+var H={0:[],1:[[780,1200]],2:[[570,1200]],3:[[570,1200]],4:[[570,1200]],5:[[570,750],[870,1260]],6:[[540,1260]]};
+var cur="fr";
+function apply(l){
+ cur=l;var t=T[l],d=document.documentElement;
+ d.lang=l;d.dir=l==="ar"?"rtl":"ltr";document.title=t.title;
+ document.querySelectorAll("[data-i18n]").forEach(function(e){var k=e.getAttribute("data-i18n");if(t[k]!=null)e.textContent=t[k];});
+ document.querySelectorAll("[data-i18n-html]").forEach(function(e){e.innerHTML=t[e.getAttribute("data-i18n-html")];});
+ document.querySelectorAll("[data-i18n-title]").forEach(function(e){e.title=t[e.getAttribute("data-i18n-title")];});
+ document.querySelectorAll("figure.tile").forEach(function(f){var c=f.querySelector("figcaption");f.setAttribute("aria-label",c.textContent);});
+ var b=document.getElementById("lang");b.textContent=t.langBtn;b.setAttribute("aria-label",t.langLbl);b.lang=l==="ar"?"fr":"ar";
+ document.querySelectorAll(".js-wa").forEach(function(a){a.href="https://wa.me/213558709317?text="+encodeURIComponent(t.msg);});
+ today();
+ try{localStorage.setItem("demo-lang",l);}catch(e){}
+}
+/* Heure de Paris, quel que soit le fuseau du visiteur */
+function paris(){var p={};new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Paris",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value;});return{day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday),m:+p.hour*60+ +p.minute};}
+function today(){
+ var n=paris(),day=n.day,m=n.m,t=T[cur];
+ document.querySelectorAll("#hours li").forEach(function(li){
+  var on=+li.getAttribute("data-day")===day;li.classList.toggle("today",on);
+  li.querySelector(".day").setAttribute("data-today",t.today);
+  if(on)li.setAttribute("aria-current","date");else li.removeAttribute("aria-current");
+ });
+ var open=(H[day]||[]).some(function(r){return m>=r[0]&&m<r[1];});
+ document.getElementById("status").innerHTML="<b>"+(open?t.open:t.shut)+"</b>";
+}
+document.getElementById("lang").addEventListener("click",function(){apply(cur==="fr"?"ar":"fr");});
+var start="fr";
+try{var q=new URLSearchParams(location.search).get("lang");start=q||localStorage.getItem("demo-lang")||"fr";}catch(e){}
+apply(start==="ar"?"ar":"fr");
+setInterval(today,60000);
+})();
+</script>
+</body>
+</html>
