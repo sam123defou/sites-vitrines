@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Teinte Franche, peintre en bâtiment à Angers (démonstration)</title>
+<meta name="description" content="Peinture intérieure, façades, papier peint et boiseries à Angers et 30 km autour. Devis gratuit après visite. Site de démonstration.">
+<meta name="theme-color" content="#1f4a48">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23fff' d='M0 0h32v32H0z'/%3E%3Cpath fill='%231f4a48' d='M4 4h24v17H4z'/%3E%3C/svg%3E">
+<link rel="preload" href="polices/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(polices/schibsted.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--teinte:#1f4a48;--encre:#1c2524;--gris:#55605e;--mur:#eef1ef;--x:58%;--b:32px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 18px/1.55 "Schibsted Grotesk",system-ui,sans-serif;color:var(--encre);background:#fff}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid #ffc531;outline-offset:3px}
+h1,h2{letter-spacing:-.025em;line-height:1.08;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,52px)}
+h3{font-size:22px;line-height:1.25;letter-spacing:-.01em}
+
+.haut{position:sticky;z-index:5;top:0;display:flex;justify-content:space-between;align-items:center;gap:24px;height:62px;padding:0 var(--b);background:#fff}
+.nom{font-weight:700;font-size:20px;letter-spacing:-.01em;text-decoration:none}
+.nom span{font-weight:400}
+.haut nav{display:flex;gap:28px;align-items:center;font-size:17px}
+.haut nav a{text-decoration:none}
+.haut nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.haut .tel{font-weight:700;font-size:18px;white-space:nowrap;word-spacing:.12em}
+
+.hero{position:relative;height:calc(100svh - 62px);min-height:520px;max-height:1000px;overflow:hidden}
+.ba,.ba img{position:absolute;inset:0;width:100%;height:100%}
+.ba img{object-fit:cover;object-position:50% 40%}
+.ba .av{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y;margin:0}
+.trait{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.trait svg{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px}
+.ba input:focus-visible~.trait{outline:4px solid #ffc531}
+.lab{position:absolute;top:28px;background:#fff;padding:5px 12px;font-weight:500;font-size:15px;pointer-events:none}
+.lab.a{left:var(--b)}.lab.p{right:var(--b)}
+.fiche{position:absolute;left:var(--b);bottom:32px;width:430px;background:#fff;box-shadow:0 18px 50px rgba(15,30,30,.28)}
+.aplat{height:92px;background:var(--teinte);transition:background .35s}
+.corps{padding:22px 26px 26px}
+h1{font-size:36px}
+.corps p{margin:12px 0 18px}
+.btn{display:block;width:100%;border:0;text-align:center;background:var(--teinte);color:#fff;text-decoration:none;font:inherit;font-weight:700;padding:15px 22px;cursor:pointer;transition:background .35s}
+.btn:hover{text-decoration:underline;text-underline-offset:5px}
+.teintes{position:absolute;right:var(--b);bottom:32px;display:flex;background:#fff;padding:8px;gap:8px}
+.teintes button{border:0;border-bottom:3px solid transparent;background:none;font:500 14px/1.2 "Schibsted Grotesk",sans-serif;text-align:left;color:inherit;cursor:pointer;padding:0 0 4px;width:92px}
+.teintes i{display:block;height:58px;margin-bottom:7px}
+.teintes [aria-pressed=true]{border-color:var(--encre)}
+@media(max-height:740px) and (min-width:861px){.aplat{height:40px}h1{font-size:31px}.corps{padding:18px 24px 22px}}
+
+.bloc{padding:104px var(--b);max-width:1376px;margin:auto}
+.deux{display:grid;grid-template-columns:5fr 7fr;gap:48px}
+.services{list-style:none;padding:0}
+.services li{padding:0 0 30px}
+.services p{color:var(--gris);max-width:56ch;margin-top:4px}
+
+.chantiers{background:var(--mur)}
+.murs{display:grid;grid-template-columns:5fr 6fr;gap:40px 32px;margin-top:44px}
+.murs figure{display:flex;flex-direction:column}
+.murs figure:first-child{grid-row:span 2}
+.murs figure:first-child img{flex:1 1 0;min-height:0}
+.murs img{width:100%;object-fit:cover}
+.murs figcaption{display:grid;grid-template-columns:64px 1fr;gap:16px;background:#fff;padding:8px;align-items:center}
+.murs i{display:block;align-self:stretch;min-height:58px}
+.murs b{display:block;line-height:1.3}
+.murs figcaption span{font-size:16px;color:var(--gris)}
+.note{margin-top:24px;font-size:15px;color:var(--gris)}
+
+.etapes{list-style:none;padding:0;counter-reset:e}
+.etapes li{counter-increment:e;display:grid;grid-template-columns:56px 1fr;padding-bottom:34px}
+.etapes li::before{content:counter(e);font-weight:700;font-size:30px;line-height:1;color:var(--teinte);transition:color .35s}
+.etapes p{color:var(--gris);margin-top:4px;max-width:54ch}
+
+.devis{background:var(--teinte);color:#fff;transition:background .35s}
+.devis .deux{align-items:start}
+.devis .intro p{margin-top:18px;max-width:38ch}
+.devis .gros{display:inline-block;margin-top:22px;font-weight:700;font-size:clamp(28px,3vw,38px);letter-spacing:-.02em;text-decoration:none;white-space:nowrap;word-spacing:.12em}
+.villes{font-size:16px}
+form{background:#fff;color:var(--encre);padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:block;font-weight:500;font-size:16px}
+.large{grid-column:1/-1}
+input:not([type=range]),select,textarea{display:block;width:100%;margin-top:6px;font:inherit;color:inherit;background:#fff;border:1.5px solid #7d8886;border-radius:0;padding:12px}
+textarea{min-height:112px;resize:vertical}
+form input:focus,select:focus,textarea:focus{outline:3px solid #ffc531;outline-offset:0;border-color:var(--encre)}
+#ok{font-weight:500}
+#ok:empty{display:none}
+
+footer{padding:36px var(--b);max-width:1376px;margin:auto;font-size:16px;color:var(--gris);display:flex;justify-content:space-between;gap:16px 40px;flex-wrap:wrap}
+.barre{display:none}
+
+@media(max-width:860px){
+:root{--b:18px}body{font-size:17px}
+.haut nav a:not(.tel){display:none}.nom{font-size:17px;line-height:1.2}.nom span{display:block;font-size:14px}.haut .tel{font-size:16px}
+.hero{height:auto;min-height:0;max-height:none;display:flex;flex-direction:column}
+.ba{position:relative;height:42svh;min-height:270px}.ba img{object-position:42% 40%}
+.lab{top:14px}
+.teintes{position:static;padding:12px var(--b);gap:10px}.teintes button{flex:1;width:auto}.teintes i{height:30px}
+.fiche{position:static;width:100%;box-shadow:none}.aplat{display:none}.corps{padding:10px var(--b) 24px}h1{font-size:33px}
+.bloc{padding:64px var(--b)}.deux{grid-template-columns:1fr;gap:30px}
+.murs{grid-template-columns:1fr;gap:26px;margin-top:28px}.murs figure:first-child img{flex:none;aspect-ratio:4/5}
+.etapes li{grid-template-columns:44px 1fr}
+form{grid-template-columns:1fr;padding:22px 18px;margin:0 calc(var(--b)*-1 + 8px)}
+footer{padding-bottom:100px}
+.barre{position:fixed;z-index:6;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;background:#fff;box-shadow:0 -4px 20px rgba(15,30,30,.16);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+.barre.vu{transform:none;visibility:visible}
+.barre a{padding:16px 8px;text-align:center;font-weight:700;text-decoration:none}
+.barre a:last-child{background:var(--teinte);color:#fff}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="haut">
+<a class="nom" href="#haut">Teinte Franche <span>peintre à Angers</span></a>
+<nav aria-label="Principale"><a href="#services">Services</a><a href="#chantiers">Chantiers</a><a href="#devis">Devis</a><a class="tel" href="tel:+33261912408">02 61 91 24 08</a></nav>
+</header>
+<main id="haut">
+<section class="hero" aria-label="Avant et après travaux">
+<div class="ba">
+<img id="ap" src="img/apres-vert-1800.webp" srcset="img/apres-vert-1000.webp 1000w,img/apres-vert-1800.webp 1800w" sizes="100vw" width="1800" height="1012" alt="Salon après travaux, mur repeint" fetchpriority="high">
+<img class="av" src="img/avant-1800.webp" srcset="img/avant-1000.webp 1000w,img/avant-1800.webp 1800w" sizes="100vw" width="1800" height="1012" alt="Le même salon avant travaux, mur jauni et fissuré">
+<input type="range" min="0" max="100" value="58" aria-label="Comparer avant et après">
+<div class="trait"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#fff"/><path d="M22 19l-9 9 9 9M34 19l9 9-9 9" fill="none" stroke="#1c2524" stroke-width="3"/></svg></div>
+<span class="lab a">Avant</span><span class="lab p">Après</span>
+</div>
+<div class="teintes" role="group" aria-label="Essayer une teinte sur le mur">
+<button type="button" aria-pressed="true" data-i="vert" data-c="#1f4a48"><i style="background:#1f4a48"></i>Vert sapin</button>
+<button type="button" aria-pressed="false" data-i="bleu" data-c="#27466f"><i style="background:#2b4f80"></i>Bleu nuit</button>
+<button type="button" aria-pressed="false" data-i="ocre" data-c="#80501a"><i style="background:#c98a40"></i>Ocre</button>
+</div>
+<div class="fiche"><div class="aplat"></div><div class="corps">
+<h1>Vos murs refaits, proprement et dans les temps</h1>
+<p>Peinture intérieure, façades et papier peint, à&nbsp;Angers et 30&nbsp;km autour.</p>
+<a class="btn" href="#devis">Demander un devis gratuit</a>
+</div></div>
+</section>
+
+<section class="bloc deux" id="services">
+<h2>Ce que nous peignons</h2>
+<ul class="services">
+<li><h3>Murs et plafonds</h3><p>Rebouchage, ponçage, sous-couche et deux couches de finition. Une pièce ou toute la maison.</p></li>
+<li><h3>Façades et volets</h3><p>Nettoyage, reprise des fissures et peinture adaptée au support et à l’exposition.</p></li>
+<li><h3>Papier peint</h3><p>Dépose de l’ancien, préparation du mur et pose, motifs raccordés.</p></li>
+<li><h3>Portes, escaliers et boiseries</h3><p>Ponçage et laque, sans traces de pinceau.</p></li>
+</ul>
+</section>
+
+<section class="chantiers" id="chantiers"><div class="bloc">
+<h2>Trois chantiers, trois teintes</h2>
+<div class="murs">
+<figure><img loading="lazy" src="img/chambre-1000.webp" srcset="img/chambre-560.webp 560w,img/chambre-1000.webp 1000w" sizes="(max-width:860px) 100vw,45vw" width="1000" height="1375" alt="Chambre avec un mur couleur terre cuite derrière le lit"><figcaption><i style="background:#a9663f"></i><div><b>Une chambre à Avrillé</b><span>Mur terre cuite, 2 jours</span></div></figcaption></figure>
+<figure><img loading="lazy" src="img/maison-1100.webp" srcset="img/maison-640.webp 640w,img/maison-1100.webp 1100w" sizes="(max-width:860px) 100vw,50vw" width="1100" height="688" alt="Maison à façade blanche et volets gris clair"><figcaption><i style="background:#b9c1c0"></i><div><b>Une façade à Bouchemaine</b><span>Blanc et volets gris perle, 8 jours</span></div></figcaption></figure>
+<figure><img loading="lazy" src="img/papier-1100.webp" srcset="img/papier-640.webp 640w,img/papier-1100.webp 1100w" sizes="(max-width:860px) 100vw,50vw" width="1100" height="688" alt="Chambre avec papier peint à petits motifs et boiseries bleu canard"><figcaption><i style="background:#17506a"></i><div><b>Une chambre d’amis à Angers</b><span>Papier peint et boiseries bleu canard, 4 jours</span></div></figcaption></figure>
+</div>
+<p class="note">Photos d’illustration. Sur votre site, ce sont vos propres chantiers.</p>
+</div></section>
+
+<section class="bloc deux" id="deroulement">
+<h2>De la visite au dernier coup de rouleau</h2>
+<ol class="etapes">
+<li><div><h3>Nous venons voir</h3><p>Visite gratuite, mesures et conseils sur les teintes.</p></div></li>
+<li><div><h3>Vous recevez un devis clair</h3><p>Le prix, les produits et les dates, pièce par pièce.</p></div></li>
+<li><div><h3>Nous protégeons, puis nous peignons</h3><p>Sols et meubles couverts, chantier rangé chaque soir.</p></div></li>
+<li><div><h3>Nous faisons le tour ensemble</h3><p>Les retouches sont faites avant notre départ.</p></div></li>
+</ol>
+</section>
+
+<section class="devis" id="devis"><div class="bloc deux">
+<div class="intro"><h2>Parlons de vos murs</h2>
+<p>Décrivez votre projet en deux minutes, ou appelez-nous directement.</p>
+<a class="gros" href="tel:+33261912408">02 61 91 24 08</a>
+<p class="villes">Nous travaillons à Angers, Avrillé, Beaucouzé, Bouchemaine, Écouflant, Les Ponts-de-Cé, Saint-Barthélemy-d’Anjou, Trélazé et dans un rayon de 30&nbsp;km.</p></div>
+<form id="f">
+<label class="large">Votre projet<select name="projet"><option>Murs et plafonds</option><option>Façade ou volets</option><option>Papier peint</option><option>Portes, escalier, boiseries</option></select></label>
+<label>Votre nom<input name="nom" autocomplete="name" required></label>
+<label>Votre téléphone<input name="tel" type="tel" autocomplete="tel" required></label>
+<label>Votre ville<input name="ville" autocomplete="address-level2"></label>
+<label>Teinte envisagée<input name="teinte" id="t" value="Vert sapin"></label>
+<label class="large">Quelques détails<textarea name="msg" placeholder="Exemple : salon de 25 m², murs fissurés"></textarea></label>
+<button class="btn large">Demander un devis gratuit</button>
+<p class="large" id="ok" role="status"></p>
+</form>
+</div></section>
+</main>
+<footer><span>Site de démonstration : entreprise fictive, image «&nbsp;avant&nbsp;» simulée.</span><span>Site créé par Samai</span></footer>
+<div class="barre"><a href="tel:+33261912408">Appeler</a><a href="#devis">Devis gratuit</a></div>
+<script>
+const $=s=>document.querySelector(s),root=document.documentElement,r=$('.ba input'),pos=v=>$('.hero').style.setProperty('--x',v+'%');
+let touche=false;
+r.addEventListener('input',()=>{touche=true;pos(r.value)});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)addEventListener('load',()=>{let t0;const f=t=>{if(touche)return;t0??=t;const p=Math.min((t-t0)/1400,1);pos(100-42*(1-Math.pow(1-p,4)));p<1&&requestAnimationFrame(f)};requestAnimationFrame(f)});
+const src=(n,l)=>`img/apres-${n}-${l}.webp`;
+document.querySelectorAll('.teintes button').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.teintes button').forEach(o=>o.setAttribute('aria-pressed',o===b));
+    $('#ap').srcset=`${src(b.dataset.i,1000)} 1000w,${src(b.dataset.i,1800)} 1800w`;$('#ap').src=src(b.dataset.i,1800);
+    root.style.setProperty('--teinte',b.dataset.c);$('#t').value=b.textContent.trim();
+    if(r.value>40){touche=true;r.value=innerWidth>860?Math.max(46,Math.ceil(52000/innerWidth)):30;pos(r.value)}
+  });
+});
+$('#f').addEventListener('submit',e=>{e.preventDefault();$('#ok').textContent='Démonstration : rien n’a été envoyé. Sur votre site, cette demande arrive dans votre boîte e-mail.'});
+let bas=false,dev=false;const maj=()=>$('.barre').classList.toggle('vu',bas&&!dev);
+new IntersectionObserver(([e])=>{bas=!e.isIntersecting;maj()}).observe($('.hero'));
+new IntersectionObserver(([e])=>{dev=e.isIntersecting;maj()}).observe($('#f'));
+</script>
+</body></html>
